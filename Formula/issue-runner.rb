@@ -1,8 +1,8 @@
 class IssueRunner < Formula
   desc "One Claude Code session per GitHub issue, each in its own git worktree"
   homepage "https://github.com/iamnotdou/issue-runner"
-  url "https://registry.npmjs.org/@iamnotdou/issue-runner/-/issue-runner-0.1.0.tgz"
-  sha256 "708774cdf208da9a3359b3b4137ebfdaba068affecaedcca60d266e3a9f935d0"
+  url "https://registry.npmjs.org/run-issues/-/run-issues-0.1.0.tgz"
+  sha256 "870daba92640b3a9e65cc62b828167da62d099c2724bdeecaa4703000f3fc34a"
   license "MIT"
 
   depends_on "bun"
